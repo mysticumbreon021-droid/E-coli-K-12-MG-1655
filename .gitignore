@@ -1,0 +1,20 @@
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# macOS metadata
+.DS_Store
+
+# Linux editor backups and temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
